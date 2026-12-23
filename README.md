@@ -74,6 +74,35 @@ The global closure of N3 remains under investigation.
 
 The general 9/9 problem for configurations involving four or more distinct prime factors also remains open.
 
+
+
+## Research Architecture — MILO
+
+```mermaid
+flowchart TD
+    A["MILO PROJECT<br/>3×3 Magic Squares of Squares"]
+
+    A --> N1["N1 — One distinct prime factor"]
+    A --> N2["N2 — Two distinct prime factors"]
+    A --> N3["N3 — Three distinct prime factors"]
+
+    N1 --> C1["Formally closed"]
+    N2 --> C2["Formally closed"]
+    N3 --> C3["Ongoing research"]
+
+    C1 --> G["General 9/9 Problem"]
+    C2 --> G
+    C3 --> G
+
+    G --> O["Open mathematical frontier"]
+
+    A --> V["Formal Verification"]
+    V --> L["Lean 4 + Mathlib"]
+    V --> P["Python + SymPy"]
+```
+
+
+
 ## 5. Mathematical Methods
 
 The research incorporates several mathematical disciplines:
@@ -166,10 +195,13 @@ This publication methodology is an integral part of the MILO Project.
 
 The following example illustrates this structure:
 
-| 1366 | 1 | 976 |
-|---:|---:|---:|
-| 391 | 781 | 1171 |
-| 586 | 1561 | 196 |
+<table>
+<tbody>
+<tr><td>1366</td><td>1</td><td>976</td></tr>
+<tr><td>391</td><td>781</td><td>1171</td></tr>
+<tr><td>586</td><td>1561</td><td>196</td></tr>
+</tbody>
+</table>
 
 Magic constant: 2343.
 
