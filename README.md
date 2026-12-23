@@ -153,4 +153,26 @@ The research will continue to be released progressively, preserving the independ
 
 **MILO is an ongoing research project. Its public publication sequence represents a gradual release of a substantially larger accumulated body of mathematical work.**
 
+
+## Mathematical Structure of the Publication Sequence
+
+The publication sequence of the MILO Project follows a mathematical structure based on primitive 3×3 magic squares.
+
+The identification numbers of theorems are deliberately arranged into groups of nine, forming primitive magic-square matrices in which all rows, columns and main diagonals have the same sum.
+
+Therefore, the apparent numerical discontinuity between successive publications is intentional. Each group of theorem identifiers belongs to a specific mathematical arrangement.
+
+This publication methodology is an integral part of the MILO Project.
+
+The following example illustrates this structure:
+
+| 1366 | 1 | 976 |
+|---:|---:|---:|
+| 391 | 781 | 1171 |
+| 586 | 1561 | 196 |
+
+Magic constant: 2343.
+
+The publication order is thus governed by a primitive magic-square structure rather than conventional numerical sequencing.
+
 *Research status: December 22, 2026.*
