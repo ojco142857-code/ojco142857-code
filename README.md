@@ -154,7 +154,7 @@ The research will continue to be released progressively, preserving the independ
 **MILO is an ongoing research project. Its public publication sequence represents a gradual release of a substantially larger accumulated body of mathematical work.**
 
 
-## Mathematical Structure of the Publication Sequence
+## 11. Mathematical Structure of the Publication Sequence
 
 The publication sequence of the MILO Project follows a mathematical structure based on primitive 3×3 magic squares.
 
