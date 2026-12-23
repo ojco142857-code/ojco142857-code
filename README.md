@@ -90,11 +90,11 @@ flowchart TD
     N2 --> C2["Formally closed"]
     N3 --> C3["Ongoing research"]
 
-    C1 --> G["General 9/9 Problem"]
+    C1 --> G["General 9/9 Research Problem"]
     C2 --> G
     C3 --> G
 
-    G --> O["Open mathematical frontier"]
+    G --> O["Open Research Frontier"]
 
     A --> V["Formal Verification"]
     V --> L["Lean 4 + Mathlib"]
